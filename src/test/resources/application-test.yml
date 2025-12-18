@@ -1,0 +1,20 @@
+spring:
+  jpa:
+    hibernate:
+      ddl-auto: create-drop
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+
+bulk-import:
+  batch-size: 10000
+  validation-batch-size: 5000
+  csv:
+    insert-file: /tmp/test-bulk-import-inserts.csv
+    update-file: /tmp/test-bulk-import-updates.csv
+  staging-table: staging_products
+
+logging:
+  level:
+    com.example.bulkimport: INFO

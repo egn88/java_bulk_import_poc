@@ -1,0 +1,29 @@
+spring:
+  application:
+    name: bulk-import
+  datasource:
+    url: jdbc:postgresql://localhost:5432/bulkimport
+    username: postgres
+    password: postgres
+    hikari:
+      maximum-pool-size: 10
+      minimum-idle: 2
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    properties:
+      hibernate:
+        dialect: org.hibernate.dialect.PostgreSQLDialect
+    open-in-view: false
+
+bulk-import:
+  batch-size: 10000
+  validation-batch-size: 5000
+  csv:
+    insert-file: /tmp/bulk-import-inserts.csv
+    update-file: /tmp/bulk-import-updates.csv
+  staging-table: staging_products
+
+logging:
+  level:
+    com.example.bulkimport: DEBUG

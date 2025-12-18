@@ -1,0 +1,155 @@
+# =============================================================================
+# Java / Maven - Build & Compiled
+# =============================================================================
+target/
+build/
+out/
+bin/
+*.class
+*.jar
+*.war
+*.ear
+*.nar
+*.zip
+*.tar.gz
+*.rar
+
+# Maven specific
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Gradle specific (if ever used)
+.gradle/
+!gradle/wrapper/gradle-wrapper.jar
+gradle-app.setting
+!gradle-wrapper.jar
+.gradletasknamecache
+
+# =============================================================================
+# Generated Sources / Annotation Processing
+# =============================================================================
+generated/
+generated-sources/
+generated-test-sources/
+apt_generated/
+.apt_generated/
+.apt_generated_tests/
+
+# Lombok
+lombok.config
+
+# MapStruct / other annotation processors
+**/generated/**
+
+# =============================================================================
+# JVM Crash Logs
+# =============================================================================
+hs_err_pid*
+replay_pid*
+*.hprof
+
+# =============================================================================
+# IDE - IntelliJ IDEA
+# =============================================================================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+.idea_modules/
+
+# =============================================================================
+# IDE - Eclipse
+# =============================================================================
+.classpath
+.project
+.settings/
+bin/
+
+# =============================================================================
+# IDE - VS Code
+# =============================================================================
+.vscode/
+
+# =============================================================================
+# IDE - NetBeans
+# =============================================================================
+nbproject/private/
+build/
+nbbuild/
+dist/
+nbdist/
+nbactions.xml
+nb-configuration.xml
+
+# =============================================================================
+# Claude Code / AI Assistants
+# =============================================================================
+.claude/
+.claude_memory/
+.anthropic/
+.cursor/
+
+# =============================================================================
+# OS Generated
+# =============================================================================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# =============================================================================
+# Temporary / Cache Files
+# =============================================================================
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+\#*\#
+
+# =============================================================================
+# Test Data (generated files)
+# =============================================================================
+/tmp/
+*.csv
+!src/test/resources/*.csv
+
+# =============================================================================
+# Environment / Secrets
+# =============================================================================
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+credentials.json
+secrets.yml
+application-local.yml
+application-local.properties
+
+# =============================================================================
+# Logs
+# =============================================================================
+logs/
+*.log
+*.log.*
+
+# =============================================================================
+# Spring Boot
+# =============================================================================
+HELP.md
+.mvn/wrapper/maven-wrapper.jar
+!.mvn/wrapper/maven-wrapper.properties
+
